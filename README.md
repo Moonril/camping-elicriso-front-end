@@ -25,6 +25,8 @@
 
 # Camping Elicrisi –  Campeggio sul Mare 🏕️🌊
 
+[![en](https://img.shields.io/badge/lang-en-green.svg)](https://github.com/Moonril/camping-elicriso-front-end/blob/main/README-EN.md)
+
 Camping Elicrisi è una piattaforma web pensata per la gestione completa di un campeggio situato a pochi passi dal mare. Il progetto integra competenze sia di **Front-End** che di **Back-End**, ed è stato sviluppato come esercizio completo di progettazione, sviluppo e organizzazione di un'applicazione reale.
 Visita la demo della parte front-end -> https://camping-elicriso-front-end.vercel.app/
 

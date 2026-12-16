@@ -25,6 +25,8 @@
 
 # Camping Elicrisi –  Camping by the Sea 🏕️🌊
 
+[![it](https://img.shields.io/badge/lang-it-green.svg)](https://github.com/Moonril/camping-elicriso-front-end/blob/main/README.md)
+
 Camping Elicrisi is a web app designed for the complete management of a campsite located just a short walk from the sea. The project incorporates both **front-end** and **back-end** expertise and was developed as a complete exercise in the design, development, and organization of a real-world application.
 Visit the front-end demo -> https://camping-elicriso-front-end.vercel.app/
 
