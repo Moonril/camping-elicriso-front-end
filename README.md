@@ -102,6 +102,36 @@ Questo progetto è stato sviluppato come sintesi delle competenze acquisite nel 
 
 
 
+<!-- USAGE EXAMPLES -->
+## Usage
+
+Tutto il sito è accessibile senza bisogno di login, eccetto la parte back office, raggiungibile cliccando la voce 'Admin' nella navbar:
+ ![alt text](/public/readmeimgs/image-1.png)
+
+- e in seguito al login:
+
+ ![alt text](/public/readmeimgs/image-2.png)
+
+- tramite Backoffice:
+![alt text](/public/readmeimgs/image-3.png)
+
+## Previews
+ In caso ci fossero problemi nel creare un admin ecco una piccola preview del Backoffice:
+
+- Le pagine del backoffice sono tre: **Prenotazioni - Clienti -Ristorante** è possibile visualizzare tutte le prenotazioni/clienti, cercare per numero/nome, ordinare per nome, stato, data di creazione e data del check-in
+![alt text](/public/readmeimgs/image-4.png)
+![alt text](/public/readmeimgs/image-6.png)
+
+- è possibile modificare lo stato della prenotazione, aggiornare la prenotazione e i clienti
+![alt text](/public/readmeimgs/image-5.png)
+![alt text](/public/readmeimgs/image-7.png)
+
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+
+
+
 
 <!-- GETTING STARTED -->
 ## Getting Started
@@ -192,33 +222,6 @@ gmail.from=
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
-<!-- USAGE EXAMPLES -->
-## Usage
-
-Tutto il sito è accessibile senza bisogno di login, eccetto la parte back office, raggiungibile cliccando la voce 'Admin' nella navbar:
- ![alt text](/public/readmeimgs/image-1.png)
-
-- e in seguito al login:
-
- ![alt text](/public/readmeimgs/image-2.png)
-
-- tramite Backoffice:
-![alt text](/public/readmeimgs/image-3.png)
-
-## Previews
- In caso ci fossero problemi nel creare un admin ecco una piccola preview del Backoffice:
-
-- Le pagine del backoffice sono tre: **Prenotazioni - Clienti -Ristorante** è possibile visualizzare tutte le prenotazioni/clienti, cercare per numero/nome, ordinare per nome, stato, data di creazione e data del check-in
-![alt text](/public/readmeimgs/image-4.png)
-![alt text](/public/readmeimgs/image-6.png)
-
-- è possibile modificare lo stato della prenotazione, aggiornare la prenotazione e i clienti
-![alt text](/public/readmeimgs/image-5.png)
-![alt text](/public/readmeimgs/image-7.png)
-
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
 
